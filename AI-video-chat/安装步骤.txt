@@ -1,0 +1,25 @@
+conda create -p ./venv python=3.11
+
+conda activate I:\AI-video-chat\venv
+
+pip install -r I:\AI-video-chat\backend\requirements.txt
+
+
+=========================
+注意激活环境后
+
+
+(I:\AI-video-chat\venv) C:\Users\Administrator>I:
+
+(I:\AI-video-chat\venv) I:\>
+
+(I:\AI-video-chat\venv) I:\>cd I:\2025-shuziren\wav2lip256_online_250326\chuner-256\AI-video-chat\backend
+
+
+
+
+我跟你详细讲解需求，首先先分析这个视频聊天项目路径I:\2025-shuziren\wav2lip256_online_250326\chuner-256\AI-video-chat，前端运行地址
+http://127.0.0.1:8000/
+运行后，前端显示4个大按钮特别实用。分别是文本聊天，视频聊天，共享电脑，停止聊天。
+我希望你能修改另外一个前端项目，它的路径I:\2025-shuziren\wav2lip256_online_250326\chuner-256\unified-frontend，前端运行地址http://127.0.0.1:8080/，也需要有上面这4个按钮的同时，需要显示摄像头画面，还需要增加数字人显示画面。
+当我点击文本聊天，视频聊天，共享电脑，运行逻辑功能和原有的视频聊天功能一样，但是旁边需要展现数字人也就是原先端口8010运行的项目，它负责驱动数字人口型，看上去就像数字人说话。
