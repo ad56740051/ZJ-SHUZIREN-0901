@@ -1,0 +1,15 @@
+[  
+  {  
+    "imgpath": "video/chuner-stop-2",  
+    "audiopath": "silence.wav",  
+    "audiotype": 1,  
+    "loop": true  
+  },
+  {  
+    "audiotype": 2,  
+    "imgpath": "video/taohuaxiao",  
+    "audiopath":"video/taohuaxiao-1.wav",  
+    "loop": false  
+  }
+ 
+]
